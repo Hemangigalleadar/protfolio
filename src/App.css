@@ -1,0 +1,126 @@
+body{
+background:#0f172a;
+color:white;
+font-family:Segoe UI;
+}
+
+.hero{
+height:50vh;
+margin-top: 120px;
+display:flex;
+align-items:center;
+justify-content:center;
+/* background:linear-gradient(135deg,#1e293b,#312e81,#7c3aed); */
+background: white;
+}
+
+.profile-img{
+width:300px;
+height:300px;
+border-radius:50%;
+border:6px solid white;
+margin-bottom:0px;
+box-shadow:0 0 30px dimgray;
+}
+.hero h1{
+font-size:50px;
+font-weight:bold;
+}
+
+.hero span{
+ color: white;
+   text-shadow:
+    -1px -1px 0 black,
+     1px -1px 0 black,
+    -1px  1px 0 black,
+     1px  1px 0 black;
+}
+
+.about-box{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 0 20px black;
+}
+
+.skill-card{
+background:white;
+padding:40px;
+margin-bottom:20px;
+text-align:center;
+border-radius:20px;
+font-size:25px;
+transition:0.5s;
+cursor:pointer;
+
+}
+
+.skill-card:hover{
+transform:translateY(-10px);
+background:dimgray;
+}
+
+.project-card{
+background:white;
+padding:30px;
+border-radius:20px;
+transition:.5s;
+margin-bottom:20px;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+background:dimgray;
+
+}
+
+.contact-section{
+
+padding:10px 0;
+background:white;
+}
+
+.contact-box{
+max-width:500px;
+margin:auto;
+background:dimgray;
+padding:40px;
+border-radius:15px;
+}
+
+footer{
+background:white;
+padding:20px;
+text-align:center;
+}
+.drop-name span {
+  display: inline-block;
+  color:dark;
+  font-weight: bold;
+  opacity: 0;
+  transform: translateY(-50px);
+  animation: drop 0.5s ease forwards;
+}
+
+/* Delay for each letter */
+.drop-name span:nth-child(1) { animation-delay: 0s; }
+.drop-name span:nth-child(2) { animation-delay: 0.1s; }
+.drop-name span:nth-child(3) { animation-delay: 0.2s; }
+.drop-name span:nth-child(4) { animation-delay: 0.3s; }
+.drop-name span:nth-child(5) { animation-delay: 0.4s; }
+.drop-name span:nth-child(6) { animation-delay: 0.5s; }
+.drop-name span:nth-child(7) { animation-delay: 0.6s; }
+
+@keyframes drop {
+  0% {
+    opacity: 0;
+    transform: translateY(-50px)
+  }
+  70% {
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
